@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+*.exe
+*.test
+coverage.out
+bin/
+build/
+dist/
+.tmp/

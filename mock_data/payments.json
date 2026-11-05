@@ -1,0 +1,17 @@
+[
+  {
+    "user_id": "customer-1",
+    "payments": [
+      {"id":"pay-101","status":"failed","amount_minor":2999,"currency":"USD","created_at":"2026-11-04T01:00:00Z"},
+      {"id":"pay-102","status":"pending","amount_minor":2999,"currency":"USD","created_at":"2026-11-04T02:00:00Z"},
+      {"id":"pay-103","status":"pending","amount_minor":2999,"currency":"USD","created_at":"2026-11-04T03:00:00Z"}
+    ]
+  },
+  {"user_id":"customer-2","payments":[]},
+  {
+    "user_id":"customer-3",
+    "payments":[
+      {"id":"pay-301","status":"succeeded","amount_minor":2999,"currency":"USD","created_at":"2026-11-01T01:00:00Z"}
+    ]
+  }
+]

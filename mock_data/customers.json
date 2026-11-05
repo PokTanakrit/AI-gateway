@@ -1,0 +1,23 @@
+[
+  {
+    "id": "customer-1",
+    "plan": "Free (upgrade attempted)",
+    "region": "unknown",
+    "seats": 0,
+    "history": "Customer for 4 months on the free tier. First time contacting support. Payment and entitlement facts are customer reports only; no payment processor or bank verification is available."
+  },
+  {
+    "id": "customer-2",
+    "plan": "Enterprise",
+    "region": "Thailand",
+    "seats": 45,
+    "history": "Customer for 8 months. First critical issue. No live telemetry or regional incident confirmation is available in this POC."
+  },
+  {
+    "id": "customer-3",
+    "plan": "Pro",
+    "region": "unknown",
+    "seats": 0,
+    "history": "Customer for 5 months. Active user with daily logins. No previous support tickets."
+  }
+]

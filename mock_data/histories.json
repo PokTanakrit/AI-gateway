@@ -1,0 +1,62 @@
+[
+  {
+    "user_id": "customer-1",
+    "messages": [
+      {
+        "id": "case1-m1",
+        "when": "3 hours ago",
+        "content": "My payment failed when I tried to upgrade to Pro. Can you check what's wrong?"
+      },
+      {
+        "id": "case1-m2",
+        "when": "2 hours ago",
+        "content": "I tried again with a different card. Now I see TWO pending charges but my account still shows Free plan??"
+      },
+      {
+        "id": "case1-m3",
+        "when": "1 hour ago",
+        "content": "Okay this is getting ridiculous. Just checked my bank app - I have THREE charges of $29.99 now. None of them refunded. And I STILL don't have Pro access."
+      }
+    ]
+  },
+  {
+    "user_id": "customer-2",
+    "messages": [
+      {
+        "id": "case2-m1",
+        "when": "2 hours ago",
+        "content": "ระบบเข้าไม่ได้ครับ ขึ้น error 500"
+      },
+      {
+        "id": "case2-m2",
+        "when": "1.5 hours ago",
+        "content": "ลองหลายเครื่องแล้ว ทั้ง Chrome, Safari, Firefox ผลเหมือนกันหมด เพื่อนร่วมงานก็เข้าไม่ได้เหมือนกัน"
+      },
+      {
+        "id": "case2-m3",
+        "when": "45 mins ago",
+        "content": "ตอนนี้ลูกค้าโวยเข้ามาเยอะมาก เรามี demo กับลูกค้ารายใหญ่บ่ายนี้ ถ้าระบบไม่กลับมา deal นี้อาจจะหลุด"
+      }
+    ]
+  },
+  {
+    "user_id": "customer-3",
+    "messages": [
+      {
+        "id": "case3-m1",
+        "when": "2 days ago",
+        "content": "Hey, just wondering if you support dark mode? No rush 😊"
+      },
+      {
+        "id": "case3-m2",
+        "when": "1 day ago",
+        "content": "Thanks for the reply! Oh nice, so it's in Settings > Appearance. Found it! But hmm I'm on Pro plan and I only see 'Light' and 'System Default' options. No dark mode toggle?"
+      },
+      {
+        "id": "case3-m3",
+        "when": "1 day ago, 3 hours later",
+        "content": "Okay so I switched to 'System Default' and my Mac is set to dark mode, but your app still shows light theme. Is this a bug or am I missing something?"
+      }
+    ]
+  }
+]
